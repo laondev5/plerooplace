@@ -1,0 +1,6 @@
+{
+  "name": "The Pleroo Place",
+  "description": "Revealing Jesus, Experiencing His Fullness Until Christ is Formed in Men. A youth-driven Christian movement in Kaduna, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
